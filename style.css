@@ -491,3 +491,40 @@ footer p:last-child {
         padding: 20px;
     }
 }
+
+/* =========================
+   FOOTER FIX - FINAL OVERRIDE
+========================= */
+
+body > footer {
+    display: block !important;
+    width: 100% !important;
+    margin: 50px 0 0 !important;
+    padding: 24px 20px !important;
+    background: #111111 !important;
+    color: #cccccc !important;
+    text-align: center !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+}
+
+body > footer p {
+    display: block !important;
+    margin: 0 auto 4px !important;
+    padding: 0 !important;
+    color: #cccccc !important;
+    text-align: center !important;
+}
+
+body > footer p:first-child {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+body > footer p:last-child {
+    margin-bottom: 0 !important;
+    color: #aaaaaa !important;
+}
