@@ -531,54 +531,24 @@ body > footer p:last-child {
 
 
 /* =========================
-   16. NOTION STUDY WORKSPACE
+   16. NOTION LINK BUTTON
 ========================= */
 
-.workspace-section {
+.notion-link-row {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    margin-top: 35px;
-    padding: 24px 28px;
-    background-color: #222222;
-    color: #ffffff;
-    border: 1px solid #333333;
-    border-radius: 12px;
-}
-
-.workspace-copy {
-    min-width: 0;
-}
-
-.workspace-label {
-    color: #aaaaaa;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1.2px;
-    margin-bottom: 5px;
-}
-
-.workspace-copy h2 {
-    font-size: 22px;
-    margin-bottom: 4px;
-}
-
-.workspace-copy > p:last-child {
-    color: #cccccc;
-    font-size: 14px;
+    justify-content: flex-end;
+    margin-top: 22px;
 }
 
 .notion-button {
     display: inline-flex;
-    flex-shrink: 0;
     align-items: center;
     justify-content: center;
     gap: 10px;
     padding: 11px 17px;
-    background-color: #eeeeee;
-    color: #222222;
-    border: 1px solid #eeeeee;
+    background-color: #222222;
+    color: #ffffff;
+    border: 1px solid #222222;
     border-radius: 7px;
     font-size: 14px;
     font-weight: bold;
@@ -587,24 +557,18 @@ body > footer p:last-child {
 }
 
 .notion-button:hover {
-    background-color: #ffffff;
-    color: #111111;
+    background-color: #eeeeee;
+    color: #222222;
     transform: translateY(-2px);
 }
 
 .notion-button:focus-visible {
-    outline: 3px solid #aaaaaa;
+    outline: 3px solid #888888;
     outline-offset: 3px;
 }
 
 @media (max-width: 600px) {
-    .workspace-section {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 22px;
-    }
-
-    .notion-button {
-        width: 100%;
+    .notion-link-row {
+        justify-content: center;
     }
 }
